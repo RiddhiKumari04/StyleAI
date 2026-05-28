@@ -20,7 +20,7 @@
 
 ---
 
-### 🌐 [Live Demo](#) &nbsp;·&nbsp;
+### 🌐 [Live Demo](#) &nbsp;&nbsp;
 
 ---
 
