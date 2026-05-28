@@ -20,7 +20,7 @@
 
 ---
 
-### 🌐 [Live Demo](#) &nbsp;·&nbsp; 📖 [Documentation](#) &nbsp;·&nbsp; 🐛 [Report Bug](#) &nbsp;·&nbsp; 💡 [Request Feature](#)
+### 🌐 [Live Demo](#) &nbsp;·&nbsp;
 
 ---
 
@@ -33,33 +33,31 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="https://via.placeholder.com/700x400/0a0a0a/D4AF37?text=Landing+Page" alt="Landing Page" width="100%" style="border-radius:8px"/>
+      <img src="screenshots/landing.png" alt="Landing Page" width="100%" style="border-radius:8px"/>
       <p align="center"><b>Landing Page & Sign Up</b></p>
     </td>
     <td width="50%">
-      <img src="https://via.placeholder.com/700x400/0a0a0a/D4AF37?text=Fashion+Intelligence" alt="Home Dashboard" width="100%" style="border-radius:8px"/>
+      <img src="screenshots/home.png" alt="Home Dashboard" width="100%" style="border-radius:8px"/>
       <p align="center"><b>Fashion Intelligence – Home</b></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="https://via.placeholder.com/700x400/0a0a0a/D4AF37?text=AI+Stylist" alt="AI Stylist" width="100%" style="border-radius:8px"/>
+      <img src="screenshots/ai-stylist.png" alt="AI Stylist" width="100%" style="border-radius:8px"/>
       <p align="center"><b>AI Stylist — Upload & Analyze</b></p>
     </td>
     <td width="50%">
-      <img src="https://via.placeholder.com/700x400/0a0a0a/D4AF37?text=My+Closet" alt="My Closet" width="100%" style="border-radius:8px"/>
+      <img src="screenshots/my-closet.png" width="100%" style="border-radius:8px"/>
       <p align="center"><b>My Closet — Wardrobe Management</b></p>
     </td>
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://via.placeholder.com/1400x400/0a0a0a/D4AF37?text=The+Fashion+Archive" alt="Fashion Archive" width="100%" style="border-radius:8px"/>
+      <img src="screenshots/archive.png" alt="Fashion Archive" width="100%" style="border-radius:8px"/>
       <p align="center"><b>Fashion Archive — Editorial Collection</b></p>
     </td>
   </tr>
 </table>
-
-> 💡 *Replace the placeholder images above with actual screenshots from your `/docs/screenshots/` folder.*
 
 <br/>
 
@@ -479,15 +477,24 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-**StyleAI** — Built with ♥ and ✦
+  <tr>
+    <td align="center">
+      <a href="https://github.com/RiddhiKumari04">
+        <img src="https://github.com/RiddhiKumari04.png" width="100px;" alt="Riddhi Kumari"/><br />
+        <sub><b>Riddhi Kumari</b></sub>
+      </a><br />
+      <sub>💻 Software Developer</sub>
+    </td>
+  </tr>
 
-*Powered by [Anthropic Claude](https://anthropic.com) · Styled by vision*
+
 
 <br/>
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-yourusername-black?style=flat-square&logo=github)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/yourusername)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-D4AF37?style=flat-square)](https://yourportfolio.com)
+[![GitHub](https://img.shields.io/badge/GitHub-RiddhiKumari04-black?style=flat-square&logo=github)](https://github.com/RiddhiKumari04)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](www.linkedin.com/in/riddhi-k-4735a8342)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-D4AF37?style=flat-square)](https://riddhikumari.in/)
 
 </div>
 
